@@ -30,7 +30,7 @@ npm run validate
 
 ## 새 글 추가
 
-1. `content/posts/` 의 **모든 글(draft 포함)** 과 `content/history.json` 을 읽고, 겹치는 주제·설명·예시가 없는지 확인합니다. (`CLAUDE.md` 에도 같은 규칙이 있습니다.)
+1. `content/posts/` 의 **모든 글(draft 포함)** 과 `content/history.json` 을 읽고, 겹치는 주제·설명·예시가 없는지 확인합니다. (작업 규칙은 `AGENTS.md`, AI 도구에 붙여 넣을 지시문은 `docs/write-posts-prompt.md`에 있습니다.)
 2. 마지막 글을 복사해 `008.json` 처럼 번호를 이어 새 파일을 만들고 내용을 씁니다. `no`, `topicId`, `title`, `publishDate` 는 모두 이전 글과 달라야 합니다. 새 글은 `"draft": true` 로 시작합니다.
 3. `content/history.json` 에 같은 번호의 항목을 추가합니다. 글을 지우거나 비공개로 돌려도 항목은 지우지 말고 `status` 만 `deleted` / `unpublished` 로 바꿉니다. 이 기록이 있어야 같은 topicId 를 다시 쓰는 실수를 막을 수 있습니다.
 4. 예시에 계산이 있으면 `tests/facts.test.ts` 에 확인을 추가합니다. 실제 회사·고객사 사례는 쓰지 않고 가상 예시만 씁니다.
