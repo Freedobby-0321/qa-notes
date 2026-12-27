@@ -7,7 +7,7 @@
     "id": "test-operations",
     "name": "테스트 운영"
   },
-  "draft": true,
+  "draft": false,
   "title": "테스트 환경 관리",
   "definition": "시험하는 서버와 설정을 운영 환경과 비슷하게 맞추고, 차이를 기록하고 관리하는 일입니다.",
   "usage": "시험에서는 되었는데 운영에서는 안 되는 문제를 줄이려고 환경을 맞추는 일",

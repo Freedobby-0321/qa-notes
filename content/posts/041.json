@@ -7,7 +7,7 @@
     "id": "non-functional-testing",
     "name": "비기능 테스트"
   },
-  "draft": true,
+  "draft": false,
   "title": "현지화 테스트",
   "definition": "다른 언어와 나라에 맞춰 번역한 문구, 날짜, 통화가 화면에서 깨지지 않고 알맞게 보이는지 확인하는 테스트입니다.",
   "usage": "여러 언어를 지원하는 서비스에서 번역 문구와 날짜, 숫자 표기를 점검하는 일",
