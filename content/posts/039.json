@@ -7,7 +7,7 @@
     "id": "defect-management",
     "name": "결함 관리"
   },
-  "draft": true,
+  "draft": false,
   "title": "결함 원인 분석",
   "definition": "결함이 어디서 생겼는지 원인별로 모아 보고, 반복되는 원인을 찾아 같은 결함을 줄이는 활동입니다.",
   "usage": "결함이 쌓인 뒤 어떤 단계의 문제가 많았는지 살펴 다음 프로젝트의 예방책을 정하는 일",
