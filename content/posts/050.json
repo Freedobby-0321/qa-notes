@@ -7,7 +7,7 @@
     "id": "quality-criteria",
     "name": "품질 기준"
   },
-  "draft": true,
+  "draft": false,
   "title": "요구사항 추적표",
   "definition": "요구사항과 테스트 케이스, 결함을 서로 연결해 빠진 곳과 영향 범위를 보는 표입니다.",
   "usage": "요구사항이 자주 바뀌는 프로젝트에서 무엇을 고치고 다시 시험할지 찾는 일",

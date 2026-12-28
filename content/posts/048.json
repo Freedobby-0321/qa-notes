@@ -7,7 +7,7 @@
     "id": "non-functional-testing",
     "name": "비기능 테스트"
   },
-  "draft": true,
+  "draft": false,
   "title": "네트워크 상태 테스트",
   "definition": "연결이 느리거나 끊기는 상황을 만들어, 안내와 재시도가 올바른지 확인하는 테스트입니다.",
   "usage": "지하철처럼 연결이 고르지 않은 곳에서 쓰는 앱의 저장, 주문, 전송 기능",

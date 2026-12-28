@@ -7,7 +7,7 @@
     "id": "defect-management",
     "name": "결함 관리"
   },
-  "draft": true,
+  "draft": false,
   "title": "결함 밀도",
   "definition": "코드나 기능의 크기에 비해 결함이 얼마나 나왔는지를 나타내, 크기가 다른 부분끼리 비교하는 지표입니다.",
   "usage": "여러 모듈 가운데 어디에 시험과 개선을 더 쏟을지 고르는 회의",

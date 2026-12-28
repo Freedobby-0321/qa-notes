@@ -7,7 +7,7 @@
     "id": "quality-criteria",
     "name": "품질 기준"
   },
-  "draft": true,
+  "draft": false,
   "title": "검색 품질 테스트",
   "definition": "검색 결과에 관련 있는 것이 얼마나 담기고 빠지는지를 정밀도와 재현율로 확인하는 테스트입니다.",
   "usage": "상품, 문서, 게시글 검색처럼 결과의 정답이 하나가 아닌 기능의 품질 점검",
