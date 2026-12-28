@@ -260,4 +260,31 @@ describe('글 속 숫자와 계산 확인', () => {
     const t = text(post(43));
     for (const s of ['1.4.3', '1.5.0', '2.0.0']) expect(t).toContain(s);
   });
+
+  it('45번 알림: 20:59는 바로 발송, 21:00은 보류 (21~08시 보류)', () => {
+    const toMin = (hm: string) => Number(hm.slice(0, 2)) * 60 + Number(hm.slice(3));
+    const held = (hm: string) => toMin(hm) >= toMin('21:00') || toMin(hm) < toMin('08:00');
+    expect([held('20:59'), held('21:00'), held('08:00')]).toEqual([false, true, false]);
+    const t = text(post(45));
+    for (const s of ['20:59에 발송 예정', '21:00에 발송 예정', '08:00까지 보류']) expect(t).toContain(s);
+  });
+
+  it('46번 검색 품질: 정밀도 7/10=70%, 재현율 7/14=50%', () => {
+    expect([(7 / 10) * 100, (7 / 14) * 100]).toEqual([70, 50]);
+    const t = text(post(46));
+    for (const s of ['정밀도 (7 ÷ 10)', '70%', '재현율 (7 ÷ 14)', '50%']) expect(t).toContain(s);
+  });
+
+  it('47번 결함 밀도: A는 천 줄당 3건, B는 6건', () => {
+    expect([12 / 4, 9 / 1.5]).toEqual([3, 6]);
+    const t = text(post(47));
+    for (const s of ['12 ÷ 4 = 천 줄당 3건', '9 ÷ 1.5 = 천 줄당 6건']) expect(t).toContain(s);
+  });
+
+  it('50번 요구사항 추적표: 8개 중 6개 연결, 2개 누락, 75%', () => {
+    expect(8 - 6).toBe(2);
+    expect((6 / 8) * 100).toBe(75);
+    const t = text(post(50));
+    for (const s of ['(8 − 6)', '(6 ÷ 8)', '75%']) expect(t).toContain(s);
+  });
 });
